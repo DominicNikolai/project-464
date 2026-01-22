@@ -33,8 +33,7 @@ body *::after {
   background: #c4c4c4;
   border-radius: 50%;
 }
-.pigeon__legs {
-}
+
 .pigeon__legs::before {
   top: 1px;
   left: -15px;
